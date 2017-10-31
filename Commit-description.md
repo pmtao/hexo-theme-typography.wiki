@@ -17,7 +17,7 @@ This page record some big commit description to explain code changing details.
   - `layout.jade`: 样式优化（参见下面说明）
   - `nav.jade`: 网站导航栏增加分类、标签链接；外部链接增加安全参数 `rel="noopener noreferrer"`。
   - `archive.jade`: 归档页增加标题和文章数统计
-  - `category-index.jade`: 新增的分类主页模版
+  - `category-index.jade`: 新增的分类主页模版（为了支持创建分类的主页面，特地创建了一个 npm 包：[hexo-generator-category-enhance](https://www.npmjs.com/package/hexo-generator-category-enhance)，不用像 `Next` 主题必须通过 `hexo` 命令创建一个页面的方式来实现。）
   - `category.jade`: 在某个分类的页面中增加标题和翻页链接
   - `tag-index.jade`: 新增的标签主页模版
   - `tag.jade`: 在某个标签的页面中增加标题和翻页链接
