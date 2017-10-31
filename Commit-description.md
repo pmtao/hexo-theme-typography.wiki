@@ -4,7 +4,7 @@ This page record some big commit description to explain code changing details.
 
 > 本人英文不好，以下部分暂用中文描述。
 
-此次版本提交内容比较多，具体说明如下：
+此次版本提交内容比较多，最新主题效果可以 [参考网站](https://melerpaine.com) ，具体说明如下：
 
 - 增加主题可定制的特性：
   - 支持白色主题和暗黑主题
